@@ -4,7 +4,22 @@
 
 Wo lohnt sich die Wohnungssuche? Dieses unabhängige Projekt vergleicht den Leerstand in Schweizer Gemeinden und die Nähe zu einem selbst gewählten Ort.
 
-## Farblegende
+## Glasfaser und ÖV am selben Standort
+
+Klicke auf die Karte oder gib Strasse, Hausnummer und Ort ein und wähle einen Treffer. Die Standortabfrage wird an geo.admin.ch gesendet. Beide Ergebnisse erscheinen gemeinsam am Kartenpunkt. Der Ortsvergleich bleibt auf die gewählte Gemeinde bezogen.
+
+Ab Zoom 13 zeigen die **Flächen** den Anteil der Gebäudeeingänge mit gemeldetem Glasfaserangebot im 250 × 250 m grossen Feld.
+
+| Flächenfarbe | Anteil |
+| --- | --- |
+| Rotbraun | über 0 bis 10 % |
+| Gelb | über 10 bis 50 % |
+| Hellgrün | über 50 bis 90 % |
+| Dunkelgrün | über 90 bis 100 % |
+
+Ungefärbte Flächen können fehlende Daten bedeuten. Der [Breitbandatlas des BAKOM](https://www.bakom.admin.ch/de/breitbandatlas) fasst FTTB und FTTH zusammen. Anbieter nehmen freiwillig teil. Selbst im dunkelgrünen Bereich muss die Verfügbarkeit für die konkrete Wohnung beim Anbieter geprüft werden. Die ÖV-Güteklasse des ARE beschreibt die Erschliessung am gewählten Punkt. Beide Informationen bleiben ausserhalb des Suchwerts.
+
+## Farblegende für Punkte
 
 | Kartenzeichen | Bedeutung |
 | --- | --- |
@@ -30,6 +45,6 @@ Diese Schwellen sind redaktionelle Entscheidungen. Absolute Objektzahlen begüns
 
 - [BFS · Leerwohnungszählung 2026](https://statistik.admin.ch/de/asset/36836250) · 2’110 Gemeinden am 1. Juni 2026. Die Quote umfasst Miet- und Kaufobjekte. Der Stichtag sagt nichts über heutige Inserate oder Mietpreise aus.
 - [Swiss Maps](https://github.com/interactivethings/swiss-maps) · Kartenpunkte aus Gebietsdaten von 2021, bei Fusionen teilweise aus einem früheren Teilort. Basiskarte © swisstopo.
-- Das Archiv mit sechs BILANZ-Rangplätzen von 2025, die lokalen Presseberichte und die Angaben der Zürcher Ombudsstelle bleiben vom Suchwert getrennt.
+- Das Archiv mit sechs BILANZ-Rangplätzen von 2025, die lokalen Presseberichte und die Ombudsberichte für Zürich, Bern, Winterthur und den Kanton Basel-Stadt bleiben vom Suchwert getrennt.
 
 Der Suchwert beschreibt die Wohnungssuche. Er bewertet weder die gesamte Lebensqualität noch die Integrität einer Verwaltung. Beschwerden sind keine nachgewiesenen Verstösse. Für Sicherheit, medizinische Versorgung, effektive Steuern und Mietkosten fehlt ein flächendeckender Vergleich.
